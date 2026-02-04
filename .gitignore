@@ -1,0 +1,10 @@
+# Ignore sensitive config file
+config.json
+
+# Ignore screenshots folder
+screenshots/
+
+# Ignore image files (screenshots)
+*.png
+*.jpg
+*.jpeg
